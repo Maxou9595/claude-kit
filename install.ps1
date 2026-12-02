@@ -110,5 +110,5 @@ Write-Host '=============================================' -ForegroundColor Gree
 Write-Host '  Terminé. Il reste à faire :' -ForegroundColor Green
 Write-Host '=============================================' -ForegroundColor Green
 Write-Host '  1. Recharger VS Code (Ctrl+Shift+P, puis « Developer: Reload Window »).'
-Write-Host '  2. Double-cliquer « Chrome-MCP » sur le bureau quand Claude doit piloter le navigateur.'
+Write-Host '  2. Chrome piloté : Claude l''ouvre lui-même quand il en a besoin (raccourci « Chrome-MCP » sur le bureau aussi).'
 Write-Host '  3. Dans Claude, taper /mcp et connecter Vercel, Supabase, etc. au moment où il en a besoin.'

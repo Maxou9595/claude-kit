@@ -121,9 +121,15 @@ vérification.
 
 ## Navigateur (chrome-devtools MCP)
 
-Le MCP `chrome-devtools` pilote le Chrome lancé par le raccourci « Chrome-MCP » du bureau (port
-9222, profil dédié). Si le MCP ne répond pas, c'est en général que ce Chrome n'est pas ouvert :
-je le dis en une ligne.
+Le MCP `chrome-devtools` pilote un Chrome dédié (port 9222, profil séparé), celui du raccourci
+« Chrome-MCP » du bureau. Si le MCP ne répond pas, c'est que ce Chrome n'est pas ouvert : je le
+lance moi-même, sans demander, puis je réessaie :
+
+- Windows (PowerShell) : `Start-Process "$env:USERPROFILE\.claude\kit\scripts\Chrome-MCP.bat"` ;
+- Mac : `open -a Terminal ~/.claude/kit/scripts/Chrome-MCP.command` (ou exécuter le script).
+
+Si un site demande une connexion dans ce Chrome, je demande à {{PRENOM}} de se connecter une
+fois dans la fenêtre ouverte : ce profil garde ensuite la session.
 
 - Ce Chrome peut être celui où {{PRENOM}} navigue : je ne lui vole jamais le focus et je ne
   change jamais la page qu'il regarde.
