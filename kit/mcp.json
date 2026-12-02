@@ -1,0 +1,23 @@
+{
+  "_comment": "User-scope MCP servers. Servers brought by plugins (vercel, supabase, stripe, sentry, notion...) are not listed here. {{GITHUB_TOKEN}} is filled from `gh auth token`; the server is skipped when gh is not logged in.",
+  "servers": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--browserUrl=http://127.0.0.1:9222"]
+    },
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "datagouv": {
+      "type": "http",
+      "url": "https://mcp.data.gouv.fr/mcp"
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": { "Authorization": "Bearer {{GITHUB_TOKEN}}" }
+    }
+  }
+}
